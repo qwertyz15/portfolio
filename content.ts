@@ -25,28 +25,40 @@ export type Project = {
 export type Chapter = {
   id: string;
   nav: string;
+  /** Wrap a word in *asterisks* to set it in italic serif. */
   title: string;
   blurb: string;
   projects: Project[];
+};
+
+export const contact = {
+  title: "Let's build *something*.",
+  text: "Email is the fastest way to reach me. I am based in Dhaka, Bangladesh.",
+};
+
+export const background = {
+  title: "Path so *far*",
+  blurb: "Where I have worked, what I have published, and what I work with.",
 };
 
 export const profile = {
   name: "Fahim Shahriar",
   role: "AI Engineer",
   place: "Dhaka, Bangladesh",
-  headline: "I build AI that answers from real data and sees in real time.",
+  headline: "I build AI that *answers* from real data and *sees* in real time.",
   intro:
     "For more than five years I have built and shipped retrieval systems, AI agents and real-time computer vision, along with the backends and GPU inference that keep them fast and reliable.",
-  now: "Now: ML Engineer at BRAC University",
+  now: "ML Engineer · BRAC University",
   email: "imnirobs15@gmail.com",
   github: "https://github.com/qwertyz15",
   linkedin: "https://linkedin.com/in/qwertyz15",
   cv: "/FAHIM_SHAHRIAR_CV.pdf",
+  // `to` / `dec` / `suffix` drive the count-up; `value` is what renders without JavaScript.
   numbers: [
-    { value: "5+", label: "years shipping AI to production" },
-    { value: "3.65×", label: "faster video inpainting, same quality" },
-    { value: "1.54×", label: "faster video segmentation" },
-    { value: "4", label: "teams: Sigmind, Lynkeus, TigerIT, BRAC University" },
+    { value: "5+", to: 5, dec: 0, suffix: "+", label: "years shipping AI to production" },
+    { value: "3.65×", to: 3.65, dec: 2, suffix: "×", label: "faster video inpainting, same quality" },
+    { value: "1.54×", to: 1.54, dec: 2, suffix: "×", label: "faster video segmentation" },
+    { value: "4", to: 4, dec: 0, suffix: "", label: "teams: Sigmind, Lynkeus, TigerIT, BRAC University" },
   ],
 };
 
@@ -54,7 +66,7 @@ export const chapters: Chapter[] = [
   {
     id: "genai",
     nav: "Generative AI",
-    title: "Generative AI",
+    title: "Generative *AI*",
     blurb: "Assistants that answer from real data, and agents that act on it.",
     projects: [
       {
@@ -132,7 +144,7 @@ export const chapters: Chapter[] = [
   {
     id: "vision",
     nav: "Vision",
-    title: "Real-time vision",
+    title: "Real-time *vision*",
     blurb: "Cameras that detect, track and read, on GPUs, as it happens.",
     projects: [
       {
@@ -175,7 +187,7 @@ export const chapters: Chapter[] = [
   {
     id: "speed",
     nav: "Speed",
-    title: "Making models fast",
+    title: "Making models *fast*",
     blurb: "The same answer, sooner, on less hardware.",
     projects: [
       {

@@ -1,5 +1,17 @@
 import type { Metadata, Viewport } from "next";
+import { Geist, Geist_Mono, Instrument_Serif } from "next/font/google";
 import "./globals.css";
+
+// Fonts are downloaded at build time and served from the site itself (no Google requests at runtime).
+const sans = Geist({ subsets: ["latin"], variable: "--f-sans", display: "swap" });
+const mono = Geist_Mono({ subsets: ["latin"], variable: "--f-mono", display: "swap" });
+const serif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--f-serif",
+  display: "swap",
+});
 
 const description =
   "Fahim Shahriar, AI engineer in Dhaka. Retrieval systems, AI agents, real-time computer vision and fast GPU inference.";
@@ -13,8 +25,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#F7F6F3" },
-    { media: "(prefers-color-scheme: dark)", color: "#0B0D11" },
+    { media: "(prefers-color-scheme: light)", color: "#F8F9FB" },
+    { media: "(prefers-color-scheme: dark)", color: "#090B13" },
   ],
 };
 
@@ -23,7 +35,7 @@ const boot = `(function(r){r.classList.add('js');try{var t=localStorage.getItem(
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en" suppressHydrationWarning>
+    <html lang="en" className={`${sans.variable} ${mono.variable} ${serif.variable}`} suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: boot }} />
       </head>
