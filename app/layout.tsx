@@ -14,13 +14,13 @@ const serif = Instrument_Serif({
 });
 
 const description =
-  "Fahim Shahriar, AI engineer in Dhaka. Retrieval systems, AI agents, real-time computer vision and fast GPU inference.";
+  "Fahim Shahriar, software and AI engineer in Dhaka. Backend and distributed systems, generative AI and agents, real-time computer vision and fast GPU inference.";
 
 export const metadata: Metadata = {
-  title: "Fahim Shahriar · AI Engineer",
+  title: "Fahim Shahriar · Software & AI Engineer",
   description,
-  openGraph: { title: "Fahim Shahriar · AI Engineer", description, type: "website" },
-  twitter: { card: "summary", title: "Fahim Shahriar · AI Engineer", description },
+  openGraph: { title: "Fahim Shahriar · Software & AI Engineer", description, type: "website" },
+  twitter: { card: "summary", title: "Fahim Shahriar · Software & AI Engineer", description },
 };
 
 export const viewport: Viewport = {

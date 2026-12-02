@@ -276,7 +276,7 @@ export default function Home() {
       </main>
 
       <footer className="wrap foot">
-        © {year} {profile.name} — built with Next.js, deployed on Vercel
+        © {year} {profile.name}
       </footer>
 
       <Behaviors />

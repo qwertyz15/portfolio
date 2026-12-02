@@ -43,12 +43,12 @@ export const background = {
 
 export const profile = {
   name: "Fahim Shahriar",
-  role: "AI Engineer",
+  role: "Software & AI Engineer",
   place: "Dhaka, Bangladesh",
-  headline: "I build AI that *answers* from real data and *sees* in real time.",
+  headline: "I build *software* and *AI* that hold up in the real world.",
   intro:
-    "For more than five years I have built and shipped retrieval systems, AI agents and real-time computer vision, along with the backends and GPU inference that keep them fast and reliable.",
-  now: "ML Engineer · BRAC University",
+    "For more than five years I have designed and shipped production software: backend services and distributed systems, generative AI and agents, and real-time computer vision tuned to run fast on GPUs. I care about clean architecture, measurable results and systems that keep working after launch.",
+  now: "Research Engineer · BRAC University",
   email: "imnirobs15@gmail.com",
   github: "https://github.com/qwertyz15",
   linkedin: "https://linkedin.com/in/qwertyz15",
@@ -192,7 +192,7 @@ export const chapters: Chapter[] = [
     projects: [
       {
         id: "video-removal",
-        kicker: "BRAC University · 2026–present",
+        kicker: "Research Engineer · BRAC University · 2026–present",
         title: "Remove an object from a video, then make it fast.",
         lede:
           "An end-to-end pipeline that follows an object through every frame with SAM 2.1, SAM3 and SAM3.1, removes it, and rebuilds the background with ProPainter. Then I worked on speed.",
@@ -250,7 +250,7 @@ export const timeline = [
   { year: "2021", place: "Sigmind.ai", text: "Software Engineer. APIs for face recognition, verification and NID OCR, and embedded vision in Qt/C++." },
   { year: "2022", place: "Lynkeus.ai", text: "Machine Learning Engineer. Real-time ANPR, traffic, parking and pedestrian tracking, optimized with TensorRT and served on Triton." },
   { year: "2024", place: "TigerIT Bangladesh", text: "Senior Software Engineer. An agentic vision-language assistant, AI backends and video analytics, and technical guidance across AI projects." },
-  { year: "2026", place: "BRAC University", text: "Machine Learning Engineer. Video object removal with SAM and ProPainter, and making it fast." },
+  { year: "2026", place: "BRAC University", text: "Research Engineer. Video object removal with SAM and ProPainter, and making it fast." },
 ];
 
 export const publications = [
