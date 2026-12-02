@@ -27,8 +27,8 @@ export default function Behaviors() {
 
     // Theme toggle
     const tb = d.querySelector<HTMLButtonElement>(".tb");
-    const isDark = () =>
-      root.dataset.theme ? root.dataset.theme === "dark" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+    // Light is the default for every first-time visitor; dark only after they choose it.
+    const isDark = () => root.dataset.theme === "dark";
     if (tb) {
       tb.hidden = false;
       tb.setAttribute("aria-pressed", String(isDark()));

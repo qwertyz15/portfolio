@@ -24,10 +24,7 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#F8F9FB" },
-    { media: "(prefers-color-scheme: dark)", color: "#090B13" },
-  ],
+  themeColor: "#F8F9FB",
 };
 
 // Runs before paint: marks JS as available and applies a saved theme, so nothing flashes.
